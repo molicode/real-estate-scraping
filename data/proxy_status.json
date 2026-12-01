@@ -1,6 +1,6 @@
 {
   "key_present": true,
-  "checked_at": "2026-11-30T22:02:00Z",
+  "checked_at": "2026-12-01T00:34:08Z",
   "exhausted": false,
   "request_count": 0,
   "request_limit": 1000,
@@ -8,5 +8,5 @@
   "remaining": 1000,
   "low": false,
   "proxy_paused": false,
-  "resets_at": "2026-12-01T00:00:00Z"
+  "resets_at": "2027-01-01T00:00:00Z"
 }
